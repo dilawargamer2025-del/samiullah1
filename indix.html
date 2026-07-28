@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Rock Paper Scissors</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@latest/dist/tf.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@teachablemachine/image@0.8/dist/teachablemachine-image.min.js"></script>
+</head>
+<body>
+
+<div class="container">
+
+<h1>🤖 AI Rock Paper Scissors</h1>
+
+<button onclick="init()">Start Camera</button>
+
+<div id="webcam-container"></div>
+
+<h2>Your Move</h2>
+<div id="player">-</div>
+
+<h2>Bot Move</h2>
+<div id="bot">-</div>
+
+<button onclick="playGame()">Play</button>
+
+<h2 id="result">Waiting...</h2>
+
+<div class="score">
+You: <span id="you">0</span> |
+Bot: <span id="botScore">0</span>
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
